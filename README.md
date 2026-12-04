@@ -56,7 +56,14 @@ Bestehende frontend-Einstellungen zusammenführen, keinen zweiten frontend-Block
 
 ## Prüfung und Grenzen
 
-YAML-Struktur und Textkontraste werden mit `python validate.py` geprüft (PyYAML erforderlich). Haupt- und Sekundärtext müssen mindestens 4,5:1 gegen die Kartenfläche erreichen. Die Beispielansicht wurde in Home Assistant 2026.11 in Hell und Dunkel visuell geprüft. Benutzerdefinierte Karten können eigene Farben und Layouts verwenden. Einige Frontend-Variablen sind versionsabhängig. Zielversion: HA 2026.11.
+YAML-Struktur und Textkontraste werden mit `python validate.py` geprüft (PyYAML erforderlich). Haupt- und Sekundärtext müssen mindestens 4,5:1 gegen die Kartenfläche erreichen.
+
+Visuell geprüfte Home-Assistant-Versionen:
+
+- **2026.11:** Beispielansicht in Hell und Dunkel.
+- **2026.12.0** (4. Dezember 2026, Kemmer Theme 0.1.1): native Entities-, Tile-, Markdown- und Shortcut-Karten, Schalter, Zahleneingabe sowie Heizungs- und Update-Dialog in Hell und Dunkel. Dabei wurden keine Darstellungsprobleme festgestellt; eine Anpassung der Theme-Definition war nicht erforderlich. Geräte wurden für diese Darstellungsprüfung nicht geschaltet.
+
+Diese Prüfung deckt die genannten Oberflächen ab. Die neuen Rollladen- und Kamera-Dialoge wurden nicht praktisch geprüft. Benutzerdefinierte Karten können eigene Farben und Layouts verwenden. Einige Frontend-Variablen sind versionsabhängig; die Prüfung gilt nicht pauschal für alle Karten, Geräte oder künftigen HA-Versionen.
 
 ## Herkunft und Lizenz
 
