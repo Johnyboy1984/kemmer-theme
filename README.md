@@ -3,7 +3,7 @@
 [![Validate](https://github.com/Johnyboy1984/kemmer-theme/actions/workflows/validate.yaml/badge.svg)](https://github.com/Johnyboy1984/kemmer-theme/actions/workflows/validate.yaml)
 [![Im Marketplace öffnen](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Johnyboy1984&repository=kemmer-theme&category=theme)
 
-Eigenständiges Home-Assistant-Theme mit Petrol-Akzent, ruhigen Oberflächen und Hell-/Dunkelmodus. Version 0.1.1.
+Eigenständiges Home-Assistant-Theme mit Petrol-Akzent, ruhigen Oberflächen und Hell-/Dunkelmodus. Version 0.1.2.
 
 ## Vorschau
 
@@ -67,7 +67,7 @@ Diese Prüfung deckt die genannten Oberflächen ab. Die neuen Rollladen- und Kam
 
 ## Einheitliche Diagramm- und Messwertfarben
 
-Der aktuelle Entwicklungsstand definiert acht Diagrammfarben für Hell und Dunkel. Native Verlaufskarten verwenden die Standardvariablen `color-1` bis `color-8`. Karten mit eigenen, festen Farben müssen ausdrücklich auf Theme-Variablen umgestellt werden.
+Seit Version 0.1.2 definiert das Theme acht Diagrammfarben für Hell und Dunkel. Native Verlaufskarten verwenden die Standardvariablen `color-1` bis `color-8`. Karten mit eigenen, festen Farben müssen ausdrücklich auf Theme-Variablen umgestellt werden.
 
 Für benutzerdefinierte Karten stehen zusätzlich diese CSS-Variablen bereit:
 
